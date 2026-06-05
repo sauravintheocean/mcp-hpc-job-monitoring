@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+      "cea_curie_jobs": {
+        "command": "python",
+        "args": ["cea_mcp_server.py"]
+      }
+    }
+  }

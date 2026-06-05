@@ -1,0 +1,2 @@
+total_prompts,pass_count,partial_pass_count,fail_count,pass_rate,mean_output_score,tool_success_rate,argument_success_rate,memory_success_rate,mean_execution_time_seconds,mean_es_query_time_seconds,records_with_warnings
+180,155,23,2,0.8611,0.9364,0.8686,0.7708,1.0,6.094,0.1526,6

@@ -1,0 +1,10 @@
+requests
+mcp[cli]
+elasticsearch[async]
+python-dateutil
+aiohttp
+langchain-groq
+langchain-openai
+langchain-mcp-adapters
+langgraph
+mcp-use

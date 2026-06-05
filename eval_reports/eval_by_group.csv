@@ -1,0 +1,8 @@
+benchmark_group,count,pass_count,partial_pass_count,fail_count,mean_output_score,tool_success_rate,argument_success_rate,memory_success_rate,warning_count,pass_rate
+ambiguous_reasoning,4,1,2,1,0.5,0.25,0.5,,0,0.25
+invalid_input,10,9,1,0,0.95,0.9,,,1,0.9
+memory_persistence_or_recall,10,10,0,0,1.0,1.0,,,0,1.0
+multi_tool_or_persistent_context_reasoning,38,20,17,1,0.8042,0.5526,0.7895,1.0,4,0.5263
+parameter_inference,8,6,2,0,0.875,0.875,0.75,,0,0.75
+single_tool_positive_routing,95,95,0,0,1.0,1.0,,,0,1.0
+unsupported_capability,15,14,1,0,0.9667,0.9333,,,1,0.9333

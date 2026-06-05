@@ -1,0 +1,37 @@
+# Environment variables / secrets
+.env
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+
+# Local memory / conversation history
+memory/
+
+# Elasticsearch or generated local data files, if any
+*.jsonl
+*.swf
+cea_logs/
+
+# Evaluation output files, optional
+#eval_report.xlsx
+#eval_summary.csv
+#eval_by_category.csv
+#eval_by_group.csv
+#eval_by_status.csv
+#eval_prompt_audit.csv
